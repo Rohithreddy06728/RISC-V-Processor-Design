@@ -24,19 +24,29 @@ RISC-V is an open-standard Instruction Set Architecture (ISA) based on Reduced I
 
 An ISA defines the instructions that a processor can execute and provides the interface between software and hardware.
 
-### RISC-V Instruction Set Architecture
+### 1.1 Base Integer Instructions
 
-![RISC-V ISA](Screenshots/Risc-V%20ISA.png)
+The RISC-V base integer instruction set provides the fundamental operations required by a processor. The training introduced the base integer instructions and their role in processor operation.
 
-*Figure 1: Introduction to RISC-V Instruction Set Architecture.*
+![Base Integer Instructions](ScreenShots/Base%20integer%20instructions.png)
 
-### RV64 Architecture and Register Representation
+*Figure 1: Base integer instructions in RISC-V.*
+
+### 1.2 Pseudo Instructions
+
+Pseudo instructions are assembly-language conveniences that make programs easier to write and read. They are translated into actual RISC-V instructions by the assembler.
+
+![Pseudo Instructions](ScreenShots/Pseudo%20Instructions.png)
+
+*Figure 2: RISC-V pseudo instructions.*
+
+### 1.3 RV64 Architecture and Register Representation
 
 RV64 is the 64-bit variant of the RISC-V architecture. It supports 64-bit integer registers and operations.
 
-![RV64 Representation](Screenshots/RV64%20representation.png)
+![RV64 Representation](ScreenShots/RV64%20representation.png)
 
-*Figure 2: Representation of data in the RV64 architecture.*
+*Figure 3: Representation of data in the RV64 architecture.*
 
 ---
 
@@ -48,25 +58,25 @@ Understanding number representation is essential when working with processor arc
 
 Decimal numbers are converted into binary representation for processing by digital systems.
 
-![Decimal to Binary](Screenshots/Decimal%20to%20Bin.png)
+![Decimal to Binary](ScreenShots/Decimal%20to%20Bin.png)
 
-*Figure 3: Conversion of decimal numbers into binary representation.*
+*Figure 4: Conversion of decimal numbers into binary representation.*
 
 ### 2.2 Two's Complement Representation
 
 Two's complement is a commonly used method for representing signed integers in binary. Negative values are represented by inverting the bits of the positive value and adding one.
 
-![Two's Complement](Screenshots/2%27s%20complement.png)
+![Two's Complement](ScreenShots/2%27s%20complement.png)
 
-*Figure 4: Two's complement representation of signed numbers.*
+*Figure 5: Two's complement representation of signed numbers.*
 
 ### 2.3 Data Types and Memory Requirements
 
 Different C data types occupy different amounts of memory. The practical session examined integer data types, their memory requirements, and their format specifiers.
 
-![Data Types](Screenshots/Datatypes.png)
+![Data Types](ScreenShots/Datatypes.png)
 
-*Figure 5: Comparison of integer data types, memory requirements, and format specifiers.*
+*Figure 6: Comparison of integer data types, memory requirements, and format specifiers.*
 
 ### 2.4 Long Long Integer
 
@@ -74,13 +84,13 @@ The `long long int` data type is used to represent larger integer values. Its me
 
 **Program:**
 
-![Long Long Integer Code](Screenshots/long%20long%20int%20code.png)
+![Long Long Integer Code](ScreenShots/long%20long%20int%20code.png)
 
 **Output:**
 
-![Long Long Integer Output](Screenshots/Long%20long%20inte%20code%20output.png)
+![Long Long Integer Output](ScreenShots/Long%20long%20inte%20code%20output.png)
 
-*Figure 6: Implementation and output of a long long integer program.*
+*Figure 7: Implementation and output of a long long integer program.*
 
 ---
 
@@ -94,13 +104,13 @@ A C program was used to examine the highest and lowest values that can be repres
 
 **Program:**
 
-![Signed Integer Code](Screenshots/Signed%20Highest%20lowest%20code.png)
+![Signed Integer Code](ScreenShots/Signed%20Highest%20lowest%20code.png)
 
 **Output:**
 
-![Signed Integer Output](Screenshots/Signed%20Highest%20lowest%20code%20output.png)
+![Signed Integer Output](ScreenShots/Signed%20Highest%20lowest%20code%20output.png)
 
-*Figure 7: Program and output demonstrating the range of signed integer values.*
+*Figure 8: Program and output demonstrating the range of signed integer values.*
 
 ### 3.2 Unsigned Integer – Highest Value
 
@@ -108,13 +118,13 @@ The maximum value of an unsigned integer was explored through a practical C prog
 
 **Program:**
 
-![Unsigned Integer Code](Screenshots/Unsigned%20Highest%20code.png)
+![Unsigned Integer Code](ScreenShots/Unsigned%20Highest%20code.png)
 
 **Output:**
 
-![Unsigned Integer Output](Screenshots/Unsigned%20Highest%20Output.png)
+![Unsigned Integer Output](ScreenShots/Unsigned%20Highest%20Output.png)
 
-*Figure 8: Program and output demonstrating the maximum unsigned integer value.*
+*Figure 9: Program and output demonstrating the maximum unsigned integer value.*
 
 ### 3.3 Unsigned Integer with Different Values
 
@@ -122,13 +132,13 @@ The experiment was extended by modifying the values used in the program to obser
 
 **Program:**
 
-![Unsigned Integer Modified Code](Screenshots/Unsigned%20Highest%20code%20with%20another%20value.png)
+![Unsigned Integer Modified Code](ScreenShots/Unsigned%20Highest%20code%20with%20another%20value.png)
 
 **Output:**
 
-![Unsigned Integer Modified Output](Screenshots/Unsigned%20Highest%20Output%20with%20another%20value.png)
+![Unsigned Integer Modified Output](ScreenShots/Unsigned%20Highest%20Output%20with%20another%20value.png)
 
-*Figure 9: Unsigned integer experiment using another input value.*
+*Figure 10: Unsigned integer experiment using another input value.*
 
 ### 3.4 Unsigned Integer with 2^10
 
@@ -136,13 +146,13 @@ The program was further modified to explore the effect of using a value involvin
 
 **Program:**
 
-![Unsigned Integer 2 Power 10 Code](Screenshots/Unsigned%20Highest%20code%20with%20another%20value%202%5E10.png)
+![Unsigned Integer 2 Power 10 Code](ScreenShots/Unsigned%20Highest%20code%20with%20another%20value%202%5E10.png)
 
 **Output:**
 
-![Unsigned Integer 2 Power 10 Output](Screenshots/Unsigned%20Highest%20Output%20with%20another%20value%202%5E10.png)
+![Unsigned Integer 2 Power 10 Output](ScreenShots/Unsigned%20Highest%20Output%20with%20another%20value%202%5E10.png)
 
-*Figure 10: Unsigned integer experiment using 2^10.*
+*Figure 11: Unsigned integer experiment using 2^10.*
 
 ### 3.5 Multiplication by -1
 
@@ -150,13 +160,13 @@ A practical experiment was performed to observe the effect of multiplying an int
 
 **Program:**
 
-![Multiplication by Negative One Code](Screenshots/Multiplying%20with%20-1.png)
+![Multiplication by Negative One Code](ScreenShots/Multiplying%20with%20-1.png)
 
 **Output:**
 
-![Multiplication by Negative One Output](Screenshots/Output%20multiplying%20with%20-1.png)
+![Multiplication by Negative One Output](ScreenShots/Output%20multiplying%20with%20-1.png)
 
-*Figure 11: Implementation and output of multiplication by -1.*
+*Figure 12: Implementation and output of multiplication by -1.*
 
 ---
 
@@ -172,17 +182,17 @@ A program to calculate the sum of numbers from 1 to N was used to understand the
 
 **Program – Example 1:**
 
-![Sum Program Example 1](Screenshots/Sum%201%20to%20n%20code%20example%201.png)
+![Sum Program Example 1](ScreenShots/Sum%201%20to%20n%20code%20example%201.png)
 
 **Program – Example 2:**
 
-![Sum Program Example 2](Screenshots/Sum%201%20to%20n%20code%20example%202.png)
+![Sum Program Example 2](ScreenShots/Sum%201%20to%20n%20code%20example%202.png)
 
 **Program – Example 3:**
 
-![Sum Program Example 3](Screenshots/Sum%201%20to%20n%20code%20example%203.png)
+![Sum Program Example 3](ScreenShots/Sum%201%20to%20n%20code%20example%203.png)
 
-*Figure 12: C program examples for calculating the sum of numbers from 1 to N.*
+*Figure 13: C program examples for calculating the sum of numbers from 1 to N.*
 
 ### 4.2 Program Execution and Output
 
@@ -190,37 +200,37 @@ The program was executed with different inputs to observe the calculated results
 
 **Output – Example 1:**
 
-![Sum Output 1](Screenshots/Sum%201%20to%20n%20output%201.png)
+![Sum Output 1](ScreenShots/Sum%201%20to%20n%20output%201.png)
 
 **Output – Example 2:**
 
-![Sum Output 2](Screenshots/Sum%201%20to%20n%20output%202.png)
+![Sum Output 2](ScreenShots/Sum%201%20to%20n%20output%202.png)
 
 **Output – Example 3:**
 
-![Sum Output 3](Screenshots/Sum%201%20to%20n%20output%203.png)
+![Sum Output 3](ScreenShots/Sum%201%20to%20n%20output%203.png)
 
-*Figure 13: Execution results of the sum of numbers program.*
+*Figure 14: Execution results of the sum of numbers program.*
 
 ### 4.3 Assembly Code Generation
 
 The compiled program was examined at the assembly level to understand how C statements are translated into RISC-V instructions.
 
-![Assembly Code Commands](Screenshots/Assembly%20code%20commands.png)
+![Assembly Code Commands](ScreenShots/Assembly%20code%20commands.png)
 
-*Figure 14: Commands used to generate and inspect assembly code.*
+*Figure 15: Commands used to generate and inspect assembly code.*
 
 ### 4.4 Examining the Main Program and Instructions
 
 The generated assembly instructions were inspected to understand the relationship between the source program and its machine-level representation.
 
-![Main Code](Screenshots/Main%20code.png)
+![Main Code](ScreenShots/Main%20code.png)
 
-*Figure 15: Main program and generated assembly information.*
+*Figure 16: Main program and generated assembly information.*
 
-![Main Instructions](Screenshots/Main%20instruction.png)
+![Main Instructions](ScreenShots/Main%20instruction.png)
 
-*Figure 16: Inspection of generated instructions.*
+*Figure 17: Inspection of generated instructions.*
 
 ---
 
@@ -232,19 +242,19 @@ The training session included examining instruction counts and comparing the res
 
 ### 5.1 Instruction Count
 
-![Instruction Count](Screenshots/Instruction%20count.png)
+![Instruction Count](ScreenShots/Instruction%20count.png)
 
-*Figure 17: Instruction count analysis of the program.*
+*Figure 18: Instruction count analysis of the program.*
 
 ### 5.2 Fast Command and Instruction Count
 
-![Fast Command](Screenshots/Fast%20command.png)
+![Fast Command](ScreenShots/Fast%20command.png)
 
-*Figure 18: Execution using the fast command.*
+*Figure 19: Execution using the fast command.*
 
-![Fast Instruction Count](Screenshots/Instruction%20count%20fast.png)
+![Fast Instruction Count](ScreenShots/Instruction%20count%20fast.png)
 
-*Figure 19: Instruction count obtained using the fast command.*
+*Figure 20: Instruction count obtained using the fast command.*
 
 ---
 
@@ -256,23 +266,23 @@ The practical session involved running a program using Spike and examining its e
 
 ### 6.1 Spike Output
 
-![Spike Output](Screenshots/Spike%20output.png)
+![Spike Output](ScreenShots/Spike%20output.png)
 
-*Figure 20: Program execution using the Spike simulator.*
+*Figure 21: Program execution using the Spike simulator.*
 
 ### 6.2 Spike Debugging
 
-![Spike Debugging](Screenshots/Spike%20debugging.png)
+![Spike Debugging](ScreenShots/Spike%20debugging.png)
 
-*Figure 21: Debugging a RISC-V program using Spike.*
+*Figure 22: Debugging a RISC-V program using Spike.*
 
 ### 6.3 Stack Pointer Inspection
 
 The debugging session also included inspecting the stack pointer (SP) during program execution.
 
-![Spike Debugging SP](Screenshots/Spike%20debugging%20SP.png)
+![Spike Debugging SP](ScreenShots/Spike%20debugging%20SP.png)
 
-*Figure 22: Inspection of the stack pointer during Spike debugging.*
+*Figure 23: Inspection of the stack pointer during Spike debugging.*
 
 ---
 
@@ -281,6 +291,7 @@ The debugging session also included inspecting the stack pointer (SP) during pro
 After completing Day 1, the following concepts and practical skills were explored:
 
 - Fundamentals of RISC-V Instruction Set Architecture.
+- Base integer instructions and pseudo instructions.
 - RV64 architecture and 64-bit representation.
 - Decimal-to-binary conversion and two's complement representation.
 - C integer data types and their memory requirements.

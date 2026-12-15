@@ -26,7 +26,7 @@ The session included theoretical explanations of ABI and register organization, 
 
 The Application Binary Interface (ABI) defines the low-level interface between compiled software and the execution environment. It specifies conventions such as register usage and how software interacts with the processor.
 
-![ABI Introduction](ScreenShots/ABI.png)
+![ABI Introduction](Screenshots/ABI.png)
 
 *Figure 1: Introduction to ABI.*
 
@@ -34,7 +34,7 @@ The Application Binary Interface (ABI) defines the low-level interface between c
 
 The ABI provides conventions that allow compiled programs and the underlying system to work together.
 
-![Application Binary Interface](ScreenShots/Application%20binary%20interface..png)
+![Application Binary Interface](Screenshots/Application%20binary%20interface..png)
 
 *Figure 2: Application Binary Interface.*
 
@@ -42,7 +42,7 @@ The ABI provides conventions that allow compiled programs and the underlying sys
 
 Registers are small, fast storage locations inside a processor. RISC-V uses registers to hold operands, addresses, and intermediate results during instruction execution.
 
-![Registers](ScreenShots/Registers.png)
+![Registers](Screenshots/Registers.png)
 
 *Figure 3: RISC-V register representation.*
 
@@ -50,7 +50,7 @@ Registers are small, fast storage locations inside a processor. RISC-V uses regi
 
 The RV64 architecture uses 64-bit general-purpose registers. Understanding register organization is important when examining data representation and processor operations.
 
-![64 Bit Registers](ScreenShots/64%20bit%20registers.png)
+![64 Bit Registers](Screenshots/64%20bit%20registers.png)
 
 *Figure 4: 64-bit register representation.*
 
@@ -58,7 +58,7 @@ The RV64 architecture uses 64-bit general-purpose registers. Understanding regis
 
 The ABI assigns standard names and purposes to registers. These conventions help software developers and compilers use processor registers consistently.
 
-![ABI Register Mapping](ScreenShots/ABI%20reg.png)
+![ABI Register Mapping](Screenshots/ABI%20reg.png)
 
 *Figure 5: ABI register names and their corresponding purposes.*
 
@@ -66,7 +66,7 @@ The ABI assigns standard names and purposes to registers. These conventions help
 
 The RISC-V register field uses 5 bits to identify one of 32 registers. This representation is important when understanding instruction encoding.
 
-![5 Bits Representation](ScreenShots/5%20Bits%20representation.png)
+![5 Bits Representation](Screenshots/5%20Bits%20representation.png)
 
 *Figure 6: Five-bit representation used for register identification.*
 
@@ -74,7 +74,7 @@ The RISC-V register field uses 5 bits to identify one of 32 registers. This repr
 
 The base integer instruction set provides fundamental operations supported by the RISC-V architecture.
 
-![Base Integer Instructions](ScreenShots/Base%20int%20instructions.png)
+![Base Integer Instructions](Screenshots/Base%20int%20instructions.png)
 
 *Figure 7: RISC-V base integer instructions.*
 
@@ -82,15 +82,15 @@ The base integer instruction set provides fundamental operations supported by th
 
 The session also explored double-word operations and their relationship with register values and data representation.
 
-![Doubleword Register](ScreenShots/Doubleword%20reg.png)
+![Doubleword Register](Screenshots/Doubleword%20reg.png)
 
 *Figure 8: Double-word register representation.*
 
-![Double Word Example](ScreenShots/Double%20word%20example.png)
+![Double Word Example](Screenshots/Double%20word%20example.png)
 
 *Figure 9: Double-word example.*
 
-![Double](ScreenShots/Double.png)
+![Double](Screenshots/Double.png)
 
 *Figure 10: Additional double-word representation.*
 
@@ -104,7 +104,7 @@ This section follows the exact screenshot order shown in the original `Lab work`
 
 The session introduced the relationship between C programming and assembly language as part of the RISC-V software execution workflow.
 
-![C Program Using ASM](ScreenShots/C%20program%20using%20ASM.png)
+![C Program Using ASM](Screenshots/C%20program%20using%20ASM.png)
 
 *Figure 11: C program using assembly language.*
 
@@ -112,7 +112,7 @@ The session introduced the relationship between C programming and assembly langu
 
 A custom C program involving the numbers 1 to 9 was used as part of the practical session.
 
-![Custom C Code](ScreenShots/1to9%20custom%20C%20code.png)
+![Custom C Code](Screenshots/1to9%20custom%20C%20code.png)
 
 *Figure 12: Custom C program using values from 1 to 9.*
 
@@ -120,7 +120,7 @@ A custom C program involving the numbers 1 to 9 was used as part of the practica
 
 The assembly code was examined to understand how the program is represented using RISC-V assembly instructions.
 
-![Assembly Code](ScreenShots/Assembly%20code.png)
+![Assembly Code](Screenshots/Assembly%20code.png)
 
 *Figure 13: Assembly code.*
 
@@ -128,7 +128,7 @@ The assembly code was examined to understand how the program is represented usin
 
 The output obtained from the program execution was inspected.
 
-![Code Output](ScreenShots/Code%20Output.png)
+![Code Output](Screenshots/Code%20Output.png)
 
 *Figure 14: Program execution output.*
 
@@ -136,7 +136,7 @@ The output obtained from the program execution was inspected.
 
 The disassembled program was examined to understand the instructions generated from the compiled code.
 
-![Disassembly Code](ScreenShots/DisAssembly%20code.png)
+![Disassembly Code](Screenshots/DisAssembly%20code.png)
 
 *Figure 15: Disassembled RISC-V program.*
 
@@ -144,7 +144,7 @@ The disassembled program was examined to understand the instructions generated f
 
 The directory contents were inspected to understand the organization of the project files and supporting resources.
 
-![Directory Listing](ScreenShots/List%20od%20directory.png)
+![Directory Listing](Screenshots/List%20od%20directory.png)
 
 *Figure 16: Listing of the project directory.*
 
@@ -152,7 +152,7 @@ The directory contents were inspected to understand the organization of the proj
 
 The PicoRV32 Verilog source was explored as the processor design used in the practical session.
 
-![PicoRV32 Verilog](ScreenShots/Picorv32.v.png)
+![PicoRV32 Verilog](Screenshots/Picorv32.v.png)
 
 *Figure 17: PicoRV32 RTL source code.*
 
@@ -160,7 +160,7 @@ The PicoRV32 Verilog source was explored as the processor design used in the pra
 
 The testbench source was examined to understand the verification environment used for the processor.
 
-![Testbench](ScreenShots/Testbench.V.png)
+![Testbench](Screenshots/Testbench.V.png)
 
 *Figure 18: Testbench source code.*
 
@@ -168,7 +168,7 @@ The testbench source was examined to understand the verification environment use
 
 The `rv32im.sh` script was explored as part of the RISC-V tool and execution workflow.
 
-![RV32IM Script](ScreenShots/rv32im.sh.png)
+![RV32IM Script](Screenshots/rv32im.sh.png)
 
 *Figure 19: RV32IM script.*
 
@@ -176,7 +176,7 @@ The `rv32im.sh` script was explored as part of the RISC-V tool and execution wor
 
 The terminal output was examined during the practical activity.
 
-![Outputs](ScreenShots/Outputs.png)
+![Outputs](Screenshots/Outputs.png)
 
 *Figure 20: Practical session outputs.*
 
@@ -184,7 +184,7 @@ The terminal output was examined during the practical activity.
 
 The firmware hex file was inspected to understand the firmware representation used in the practical workflow.
 
-![Firmware Hex](ScreenShots/Firmware.hex.png)
+![Firmware Hex](Screenshots/Firmware.hex.png)
 
 *Figure 21: Firmware.hex file.*
 
@@ -192,7 +192,7 @@ The firmware hex file was inspected to understand the firmware representation us
 
 The firmware32 hex file was also examined as part of the processor implementation and execution workflow.
 
-![Firmware32 Hex](ScreenShots/Firmware32.hex.png)
+![Firmware32 Hex](Screenshots/Firmware32.hex.png)
 
 *Figure 22: Firmware32.hex file.*
 
@@ -200,7 +200,7 @@ The firmware32 hex file was also examined as part of the processor implementatio
 
 The session introduced the upcoming practical activity involving a RISC-V-based CPU.
 
-![Upcoming Lab](ScreenShots/Upcomming%20lab.png)
+![Upcoming Lab](Screenshots/Upcomming%20lab.png)
 
 *Figure 23: Introduction to the upcoming RISC-V CPU lab.*
 

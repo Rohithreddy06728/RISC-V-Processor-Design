@@ -18,15 +18,9 @@ The session included theoretical explanations and hands-on experiments involving
 
 ---
 
-# 1. RISC-V ISA – Explanation and Fundamentals
+# 1. RISC-V ISA – Explanation Videos
 
-## 1.1 Introduction to RISC-V ISA
-
-RISC-V is an open-standard Instruction Set Architecture (ISA) based on Reduced Instruction Set Computer (RISC) principles.
-
-An ISA defines the instructions that a processor can execute and provides the interface between software and hardware.
-
-## 1.2 Base Integer Instructions
+## 1.1 Base Integer Instructions
 
 The RISC-V base integer instruction set provides the fundamental operations required by a processor.
 
@@ -34,7 +28,7 @@ The RISC-V base integer instruction set provides the fundamental operations requ
 
 *Figure 1: RISC-V base integer instructions.*
 
-## 1.3 Pseudo Instructions
+## 1.2 Pseudo Instructions
 
 Pseudo instructions are assembly-language conveniences that make programs easier to write and read. They are translated into actual RISC-V instructions by the assembler.
 
@@ -42,7 +36,7 @@ Pseudo instructions are assembly-language conveniences that make programs easier
 
 *Figure 2: RISC-V pseudo instructions.*
 
-## 1.4 RV64 Architecture and Register Representation
+## 1.3 RV64 Architecture and Register Representation
 
 RV64 is the 64-bit variant of the RISC-V architecture. It supports 64-bit integer registers and operations.
 
@@ -50,13 +44,11 @@ RV64 is the 64-bit variant of the RISC-V architecture. It supports 64-bit intege
 
 *Figure 3: RV64 architecture and data representation.*
 
-## 1.5 Number Representation
+## 1.4 Number Representation
 
 Computers represent numerical data using binary values. Understanding number representation is essential when working with processor architectures.
 
 ### Decimal to Binary Conversion
-
-Decimal numbers are converted into binary representation for processing by digital systems.
 
 ![Decimal to Binary](ScreenShots/Decimal%20to%20Bin.png)
 
@@ -72,97 +64,99 @@ Two's complement is a commonly used method for representing signed integers in b
 
 ---
 
-# 2. Lab Work – Integer Data Types and Operations
+# 2. Labwork – GNU Compiler Toolchain and Spike
 
-This section follows the exact screenshot sequence from the first `Lab work` folder in the original ZIP.
+This section follows the exact screenshot order shown in the `Labwork` folder of the original ZIP file.
 
-## 2.1 Data Types
+## 2.1 Sum of Numbers from 1 to N – Output
 
-The session began with an exploration of C data types, their memory requirements, and their representation.
+A C program to calculate the sum of numbers from 1 to N was used to understand program execution and observe the results.
 
-![Data Types](ScreenShots/Datatypes.png)
+**Output – Example 3:**
 
-*Figure 6: Introduction to C data types.*
+![Sum Output 3](ScreenShots/Sum%201%20to%20n%20output%203.png)
 
-## 2.2 Long Long Integer
+**Output – Example 2:**
 
-The `long long int` data type was explored through a C program and its output.
+![Sum Output 2](ScreenShots/Sum%201%20to%20n%20output%202.png)
 
-**Program:**
+**Output – Example 1:**
 
-![Long Long Integer Code](ScreenShots/long%20long%20int%20code.png)
+![Sum Output 1](ScreenShots/Sum%201%20to%20n%20output%201.png)
 
-**Output:**
+## 2.2 Sum of Numbers from 1 to N – Program
 
-![Long Long Integer Output](ScreenShots/Long%20long%20inte%20code%20output.png)
+The program was examined through different code examples.
 
-*Figure 7: Long long integer implementation and output.*
+**Program – Example 3:**
 
-## 2.3 Multiplication by -1
+![Sum Program Example 3](ScreenShots/Sum%201%20to%20n%20code%20example%203.png)
 
-A practical experiment was performed to observe the effect of multiplying an integer value by -1.
+**Program – Example 2:**
 
-**Program:**
+![Sum Program Example 2](ScreenShots/Sum%201%20to%20n%20code%20example%202.png)
 
-![Multiplication by Negative One Code](ScreenShots/Multiplying%20with%20-1.png)
+**Program – Example 1:**
 
-**Output:**
+![Sum Program Example 1](ScreenShots/Sum%201%20to%20n%20code%20example%201.png)
 
-![Multiplication by Negative One Output](ScreenShots/Output%20multiplying%20with%20-1.png)
+*Figure 6: C program examples and output for calculating the sum of numbers from 1 to N.*
 
-*Figure 8: Multiplication of an integer by -1.*
+## 2.3 Spike Simulator and Debugging
 
-## 2.4 Signed Integer – Highest and Lowest Values
+Spike is a RISC-V ISA simulator used to execute and debug RISC-V programs.
 
-A C program was used to examine the highest and lowest values represented by a signed integer.
+**Spike Output:**
 
-**Output:**
+![Spike Output](ScreenShots/Spike%20output.png)
 
-![Signed Integer Output](ScreenShots/Signed%20Highest%20lowest%20code%20output.png)
+**Spike Debugging:**
 
-**Program:**
+![Spike Debugging](ScreenShots/Spike%20debugging.png)
 
-![Signed Integer Code](ScreenShots/Signed%20Highest%20lowest%20code.png)
+**Stack Pointer Inspection:**
 
-*Figure 9: Signed integer range experiment.*
+![Spike Debugging SP](ScreenShots/Spike%20debugging%20SP.png)
 
-## 2.5 Unsigned Integer Experiments
+*Figure 7: Program execution and debugging using Spike, including stack pointer inspection.*
 
-The practical session explored unsigned integer values using different inputs.
+## 2.4 Main Program and Instructions
 
-**Program – Experiment 1:**
+The main program and its corresponding instructions were inspected to understand the relationship between source code and machine-level representation.
 
-![Unsigned Integer Code 2 Power 10](ScreenShots/Unsigned%20Highest%20code%20with%20another%20value%202%5E10.png)
+**Main Instructions:**
 
-**Program – Experiment 2:**
+![Main Instructions](ScreenShots/Main%20instruction.png)
 
-![Unsigned Integer Modified Code](ScreenShots/Unsigned%20Highest%20code%20with%20another%20value.png)
+**Main Code:**
 
-**Program – Experiment 3:**
+![Main Code](ScreenShots/Main%20code.png)
 
-![Unsigned Integer Code](ScreenShots/Unsigned%20Highest%20code.png)
+*Figure 8: Main program and generated instruction inspection.*
 
-**Output – Experiment 1:**
+## 2.5 Instruction Count Analysis
 
-![Unsigned Integer Output 2 Power 10](ScreenShots/Unsigned%20Highest%20Output%20with%20another%20value%202%5E10.png)
+Instruction count analysis helps understand the number of instructions generated during program execution.
 
-**Output – Experiment 2:**
+**Instruction Count:**
 
-![Unsigned Integer Modified Output](ScreenShots/Unsigned%20Highest%20Output%20with%20another%20value.png)
+![Instruction Count](ScreenShots/Instruction%20count.png)
 
-**Output – Experiment 3:**
+**Instruction Count – Fast:**
 
-![Unsigned Integer Output](ScreenShots/Unsigned%20Highest%20Output.png)
+![Instruction Count Fast](ScreenShots/Instruction%20count%20fast.png)
 
-*Figure 10: Unsigned integer experiments using different values.*
+*Figure 9: Instruction count analysis.*
 
----
+## 2.6 Fast Command
 
-# 3. Lab Work – GNU Compiler Toolchain and Spike
+The fast command used during the practical session was explored.
 
-This section follows the exact screenshot sequence from the second `Labwork` folder in the original ZIP.
+![Fast Command](ScreenShots/Fast%20command.png)
 
-## 3.1 Assembly Code Generation
+*Figure 10: Execution using the fast command.*
+
+## 2.7 Assembly Code Generation
 
 The compiled program was examined at the assembly level to understand how C statements are translated into RISC-V instructions.
 
@@ -170,91 +164,93 @@ The compiled program was examined at the assembly level to understand how C stat
 
 *Figure 11: Commands used for assembly code generation and inspection.*
 
-## 3.2 Fast Command
+---
 
-The fast command used during the practical session was explored.
+# 3. Lab Work – Integer Data Types and Operations
 
-![Fast Command](ScreenShots/Fast%20command.png)
+This section follows the exact screenshot order shown in the `Lab work` folder of the original ZIP file.
 
-*Figure 12: Execution using the fast command.*
+## 3.1 Unsigned Integer Experiments – Output
 
-## 3.3 Instruction Count Analysis
+The practical session explored unsigned integer values using different inputs.
 
-Instruction count analysis helps understand the number of instructions generated during program execution.
+**Output – Experiment 1:**
 
-**Instruction Count – Fast:**
+![Unsigned Integer Output](ScreenShots/Unsigned%20Highest%20Output.png)
 
-![Instruction Count Fast](ScreenShots/Instruction%20count%20fast.png)
+**Output – Experiment 2:**
 
-**Instruction Count:**
+![Unsigned Integer Modified Output](ScreenShots/Unsigned%20Highest%20Output%20with%20another%20value.png)
 
-![Instruction Count](ScreenShots/Instruction%20count.png)
+**Output – Experiment 3:**
 
-*Figure 13: Instruction count analysis.*
+![Unsigned Integer Output 2 Power 10](ScreenShots/Unsigned%20Highest%20Output%20with%20another%20value%202%5E10.png)
 
-## 3.4 Main Code and Instructions
+## 3.2 Unsigned Integer Experiments – Program
 
-The main program and its corresponding instructions were inspected to understand the relationship between source code and machine-level representation.
+**Program – Experiment 1:**
 
-**Main Code:**
+![Unsigned Integer Code](ScreenShots/Unsigned%20Highest%20code.png)
 
-![Main Code](ScreenShots/Main%20code.png)
+**Program – Experiment 2:**
 
-**Main Instructions:**
+![Unsigned Integer Modified Code](ScreenShots/Unsigned%20Highest%20code%20with%20another%20value.png)
 
-![Main Instructions](ScreenShots/Main%20instruction.png)
+**Program – Experiment 3:**
 
-*Figure 14: Main program and generated instruction inspection.*
+![Unsigned Integer Code 2 Power 10](ScreenShots/Unsigned%20Highest%20code%20with%20another%20value%202%5E10.png)
 
-## 3.5 Spike Debugging and Stack Pointer
+*Figure 12: Unsigned integer programs and their corresponding outputs.*
 
-Spike is a RISC-V ISA simulator used to execute and debug RISC-V programs.
+## 3.3 Signed Integer – Highest and Lowest Values
 
-The practical session included examining the stack pointer (SP) during program execution.
+A C program was used to examine the highest and lowest values represented by a signed integer.
 
-**Stack Pointer Inspection:**
+**Program:**
 
-![Spike Debugging SP](ScreenShots/Spike%20debugging%20SP.png)
+![Signed Integer Code](ScreenShots/Signed%20Highest%20lowest%20code.png)
 
-**Spike Debugging:**
+**Output:**
 
-![Spike Debugging](ScreenShots/Spike%20debugging.png)
+![Signed Integer Output](ScreenShots/Signed%20Highest%20lowest%20code%20output.png)
 
-**Spike Output:**
+*Figure 13: Signed integer range experiment.*
 
-![Spike Output](ScreenShots/Spike%20output.png)
+## 3.4 Multiplication by -1
 
-*Figure 15: Program execution and debugging using Spike.*
+A practical experiment was performed to observe the effect of multiplying an integer value by -1.
 
-## 3.6 Sum of Numbers from 1 to N
+**Output:**
 
-A C program to calculate the sum of numbers from 1 to N was used to understand program compilation and execution.
+![Multiplication by Negative One Output](ScreenShots/Output%20multiplying%20with%20-1.png)
 
-**Program – Example 1:**
+**Program:**
 
-![Sum Program Example 1](ScreenShots/Sum%201%20to%20n%20code%20example%201.png)
+![Multiplication by Negative One Code](ScreenShots/Multiplying%20with%20-1.png)
 
-**Program – Example 2:**
+*Figure 14: Multiplication of an integer by -1.*
 
-![Sum Program Example 2](ScreenShots/Sum%201%20to%20n%20code%20example%202.png)
+## 3.5 Long Long Integer
 
-**Program – Example 3:**
+The `long long int` data type was explored through a C program and its output.
 
-![Sum Program Example 3](ScreenShots/Sum%201%20to%20n%20code%20example%203.png)
+**Output:**
 
-**Output – Example 1:**
+![Long Long Integer Output](ScreenShots/Long%20long%20inte%20code%20output.png)
 
-![Sum Output 1](ScreenShots/Sum%201%20to%20n%20output%201.png)
+**Program:**
 
-**Output – Example 2:**
+![Long Long Integer Code](ScreenShots/long%20long%20int%20code.png)
 
-![Sum Output 2](ScreenShots/Sum%201%20to%20n%20output%202.png)
+*Figure 15: Long long integer implementation and output.*
 
-**Output – Example 3:**
+## 3.6 Data Types
 
-![Sum Output 3](ScreenShots/Sum%201%20to%20n%20output%203.png)
+The session also explored C data types, their memory requirements, and their representation.
 
-*Figure 16: C program examples and execution results for calculating the sum of numbers from 1 to N.*
+![Data Types](ScreenShots/Datatypes.png)
+
+*Figure 16: Introduction to C data types.*
 
 ---
 
@@ -287,3 +283,4 @@ These fundamentals provide the foundation for the upcoming training sessions on 
 
 **Training Part:** Part 1 – RISC-V Instruction Set Architecture  
 **Session:** Day 1 – Introduction to RISC-V ISA and GNU Compiler Toolchain
+

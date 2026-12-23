@@ -53,6 +53,18 @@ Topics explored:
 
 [View Day 2 Documentation](./Part%201-RISC-V%20Instruction%20Set%20Architecture/Day%202-Introduction%20to%20ABI%20and%20basic%20verification%20flow/)
 
+### Assignment 2 – Pipelined Arithmetic Using TL-Verilog
+
+Topics covered:
+
+- Two-stage pipelined arithmetic design
+- TL-Verilog implementation
+- Pipeline stages and cycle propagation
+- Simulation and waveform analysis
+- Functional verification and PASS results
+
+[View Assignment 2](Part%201-RISC-V%20Instruction%20Set%20Architecture/Assignment_2/)
+
 ## Tools and Technologies
 
 - **RISC-V ISA** – Processor instruction set architecture
@@ -79,6 +91,13 @@ RISC-V-Processor-Design/
     └── Day 2-Introduction to ABI and basic verification flow/
         ├── README.md
         └── Screenshots/
+        ├── Assignment_2/
+        ├── README.md
+        ├── documentation/
+        └── Assignment_2_TL_Verilog.pdf
+           ├── programs/
+           ├── results/
+           └── screenshots/
 ```
 
 ## Documentation Approach

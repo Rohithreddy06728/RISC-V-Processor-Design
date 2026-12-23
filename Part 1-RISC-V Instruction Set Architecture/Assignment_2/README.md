@@ -195,7 +195,7 @@ Assignment_2/
 
 ## 9. Submission documentation
 
-- [Complete editable assignment report](documentation/Assignment_2_TL_Verilog_25EG504B06.docx)
+- [Complete editable assignment report](documentation/Assignment_2_TL_Verilog_25EG504B06.pdf)
 - [Original assignment brief](documentation/Assignment_2_TL_Verilog.pdf)
 
 The report addresses all ten submission requirements, including the complete source, theoretical calculations, three original screenshots, cycle-by-cycle explanation and partitioning justification.

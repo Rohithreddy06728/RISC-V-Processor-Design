@@ -1,0 +1,9 @@
+count_at_stage_0,valid_in,valid_s1,valid_out,valid_output_decimal
+1,0,0,0,
+2,1,0,0,
+3,0,1,0,
+4,1,0,1,206
+5,0,1,0,
+6,1,0,1,206
+7,0,1,0,
+8,1,0,1,206

@@ -1,0 +1,36 @@
+MAKERCHIP COMPILATION AND SIMULATION LOG — SELECTED EXCERPTS
+Roll number: 25EG504B06
+Student ID used: 50406 (assumed five-digit convention)
+
+Source: actual log pasted by the student following successful Makerchip simulation.
+The following lines are selected from that log. Build commands, tool path
+details and other intermediate diagnostic output are omitted for readability.
+No new simulation run was performed for this package.
+
+--- Actual log excerpts ---
+
+INFORM(0) (PROD_INFO): SandPiper(TM) 1.15-2026/12/06-beta-Pro from Redwood EDA, LLC
+
+WARNING(1) (UNUSED-SIG): File 'top.tlv' Line 15 (char 10)
+    Preprocessed as **../top.m4:15**(ch10):
+**$d**[7:0] = 8'd15;
+
+Signal |calc$d is assigned but never used.
+To silence this message use "\`BOGUS_USE($d)".
+
+INFORM(0) (STATS): SandPiper generated 67% of your HDL code.
+This includes: 24 signal declarations, 11 flops/latches, and 0 conditional clock signals.
+
+SandPiper returning status 1.
+
+Verilator 5.054 2026-11-01 rev v5.054
+
+Simulating and tracing...
+Simulation PASSED!!!
+
+--- End selected excerpts ---
+
+Note: formatting and whitespace are normalized. The unused D warning is
+non-fatal in this run: all four operands are derived as required, but the
+assigned operation Y = (A * B) + C does not use D. The final simulation
+result reported by Makerchip is PASS.
